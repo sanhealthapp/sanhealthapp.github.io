@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0E1726" />
+  <title>SAN Daily — Gizlilik Politikası</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="site">
+      <a class="logo" href="/">
+        <span class="mark">SAN</span>
+        <span class="name">SAN Daily</span>
+      </a>
+      <nav>
+        <a href="/">Ana sayfa</a>
+        <a href="/terms.html">Şartlar</a>
+        <a href="/support.html">Destek</a>
+      </nav>
+    </header>
+
+    <span class="tag">Gizlilik · Privacy</span>
+    <h1>Gizlilik Politikası</h1>
+    <p class="meta">Yürürlük tarihi: 28 Mayıs 2026 · Son güncelleme: 28 Mayıs 2026</p>
+
+    <div class="lang">
+      <a href="#tr" class="active" onclick="document.getElementById('tr').scrollIntoView();return false;">Türkçe</a>
+      <a href="#en" onclick="document.getElementById('en').scrollIntoView();return false;">English</a>
+    </div>
+
+    <section id="tr">
+      <h2>1. Genel</h2>
+      <p>SAN Daily ("uygulama", "biz"), kullanıcı mahremiyetini öncelikli tasarım ilkesi olarak benimser. Uygulama <strong>cihaz üstünde (on-device)</strong> çalışır; çektiğin fotoğraflar, üretilen metrikler ve kişisel temel çizgi verisi <strong>telefonunda kalır</strong>. Sunucularımıza fotoğraf gönderilmez, hesabımızda saklanmaz.</p>
+
+      <h2>2. Topladığımız Veriler</h2>
+      <h3>2.1 Cihazında kalan veriler (bize gönderilmez)</h3>
+      <ul>
+        <li>Fotoğraflar (göz, dil, tırnak, dudak, avuç, yüz) — şifreli olarak uygulama sandbox'ında.</li>
+        <li>Renk metrikleri (CIE LAB a*, b*, L*) ve kalite skorları.</li>
+        <li>Kişisel temel çizgi (rolling 14 gün), Z skorları, EWMA.</li>
+        <li>Profil tercihleri (yaş aralığı, cinsiyet, dil) — sen girersen.</li>
+      </ul>
+
+      <h3>2.2 Otomatik veriler (App Store / Google Play tarafından)</h3>
+      <p>Apple veya Google, uygulama indirmesi ve çökme raporu (crash report) gibi teknik verileri kendi politikaları çerçevesinde toplayabilir. Bu veriler bizim erişimimize anonim ve toplulaştırılmış olarak gelir.</p>
+
+      <h3>2.3 Premium üyelik (yalnızca satın alma anında)</h3>
+      <p>Pro veya Platinum aboneliği için Apple In-App Purchase ya da Google Play Billing kullanılır. Ödeme bilgisini biz görmeyiz; yalnızca platforma ait <em>opaque receipt</em> doğrulama amacıyla isteğe bağlı bir relay üzerinden (Cloudflare Worker) gönderilir. Bu relay hiçbir kişisel veriyi loglamaz; yalnızca abonelik geçerlilik tarihi cihaza geri döner.</p>
+
+      <h2>3. Verileri Nasıl Kullanırız</h2>
+      <ul>
+        <li>Cihazındaki metriklerle kişisel temel çizgini hesaplamak ve sapmaları sana bildirmek.</li>
+        <li>Geçmiş fotoğraflarınla bugünkü görseli karşılaştırmanı sağlamak.</li>
+        <li>Üyelik kademeni doğrulayarak ilgili bölgelere erişim sunmak.</li>
+      </ul>
+      <p><strong>Yapmayacaklarımız:</strong> Verini üçüncü taraflara satmak. Reklam göstermek. Profilini kohort dışı bir başka kullanıcıyla paylaşmak. Tıbbi tanı koymak.</p>
+
+      <h2>4. Tıbbi Sorumluluk Reddi</h2>
+      <p>SAN Daily bir tıbbi cihaz değildir. FDA, CE veya benzeri bir tıbbi onayı yoktur. Sağladığı bilgiler <strong>genel sağlık farkındalığı</strong> içindir, tanı veya tedavi yerine geçmez. Bir sağlık endişen varsa lütfen hekime başvur.</p>
+
+      <h2>5. Veri Saklama ve Silme</h2>
+      <p>Verilerin yalnızca cihazında durur. "Ayarlar → Tüm verileri sil" ile herhangi bir an silebilirsin. Uygulamayı kaldırırsan veriler tamamen yok olur — bizim ulaşabileceğimiz bir yedek yoktur.</p>
+
+      <h2>6. Çocuklar</h2>
+      <p>SAN Daily 13 yaş altı kullanıcıları hedeflemez. 13–18 arası kullanıcıların velileri ile birlikte kullanması önerilir.</p>
+
+      <h2>7. Kohort İstatistiği (Opsiyonel, V2)</h2>
+      <p>Gelecekte sunulacak "kohort kıyas" özelliği <strong>varsayılan olarak kapalıdır</strong> ve açıkça onayın olmadan etkinleşmez. Etkinleştirirsen yalnızca anonim, yaş aralığı bandında toplulaştırılmış metrikler (örn. ortalama sklera b*) Cloudflare Worker üzerinden gönderilir. Fotoğraf, IP, cihaz kimliği aktarılmaz.</p>
+
+      <h2>8. KVKK / GDPR Hakların</h2>
+      <p>Veriler cihazında olduğu için <strong>erişim, düzeltme ve silme</strong> hakkını uygulama içinden doğrudan kullanabilirsin. Bunun ötesinde herhangi bir veri işlememekteyiz. Yine de soruların için: <a href="mailto:privacy@sanhealthapp.com">privacy@sanhealthapp.com</a></p>
+
+      <h2>9. Politika Değişiklikleri</h2>
+      <p>Önemli değişikliklerde uygulama içinde bildirim göstereceğiz ve bu sayfayı güncelleyeceğiz.</p>
+    </section>
+
+    <hr style="border:0; border-top:1px solid var(--border); margin:3rem 0;" />
+
+    <section id="en">
+      <h1 style="font-size:1.5rem;">Privacy Policy (English)</h1>
+      <p class="meta">Effective: May 28, 2026</p>
+
+      <h2>1. Overview</h2>
+      <p>SAN Daily ("the app", "we") treats user privacy as a primary design principle. The app runs <strong>on-device</strong>; the photos you take, the metrics derived from them, and your personal baseline stay <strong>on your phone</strong>. We do not upload photos to our servers and do not store them in any account.</p>
+
+      <h2>2. Data We Collect</h2>
+      <h3>2.1 Data that stays on your device (never sent to us)</h3>
+      <ul>
+        <li>Photos (eyes, tongue, nails, lips, palm, face) — encrypted in the app sandbox.</li>
+        <li>Color metrics (CIE LAB a*, b*, L*) and quality scores.</li>
+        <li>Personal baseline (rolling 14 days), Z-scores, EWMA.</li>
+        <li>Profile preferences (age range, sex, language) — if you provide them.</li>
+      </ul>
+
+      <h3>2.2 Automatic data (collected by App Store / Google Play)</h3>
+      <p>Apple or Google may collect technical data such as download counts and crash reports under their own policies. We receive only anonymized, aggregated views of such data.</p>
+
+      <h3>2.3 Premium subscription (only at purchase time)</h3>
+      <p>Pro and Platinum subscriptions use Apple In-App Purchase or Google Play Billing. We never see your payment details; only the platform's opaque receipt is sent — optionally through a Cloudflare Worker relay — for validation. The relay does not log any personal data; only the subscription expiry is returned to the device.</p>
+
+      <h2>3. How We Use the Data</h2>
+      <ul>
+        <li>To compute your personal baseline on-device and notify you of deviations.</li>
+        <li>To let you compare today's photo with your own history.</li>
+        <li>To verify your subscription tier and unlock the relevant regions.</li>
+      </ul>
+      <p><strong>What we will not do:</strong> sell your data, show advertising, share your profile with another user, or provide medical diagnosis.</p>
+
+      <h2>4. Medical Disclaimer</h2>
+      <p>SAN Daily is not a medical device. It has no FDA, CE, or equivalent clearance. The information it provides is for <strong>general wellness awareness</strong> and does not replace diagnosis or treatment. Please consult a physician for any health concern.</p>
+
+      <h2>5. Data Retention and Deletion</h2>
+      <p>Your data lives only on your device. You can delete it any time via "Settings → Delete all data". Uninstalling the app removes everything — there is no backup we can recover.</p>
+
+      <h2>6. Children</h2>
+      <p>SAN Daily is not directed to users under 13. Users aged 13–18 should use it with parental supervision.</p>
+
+      <h2>7. Cohort Statistics (Optional, V2)</h2>
+      <p>A future "cohort comparison" feature is <strong>off by default</strong> and will not activate without explicit consent. If enabled, only anonymous, age-banded aggregated metrics (e.g. average sclera b*) are sent through the Cloudflare Worker. No photos, IPs, or device identifiers leave the device.</p>
+
+      <h2>8. GDPR / KVKK Rights</h2>
+      <p>Because your data is on your device, you can directly exercise rights of <strong>access, correction, and deletion</strong> from within the app. Beyond that, we do not process any personal data. For questions: <a href="mailto:privacy@sanhealthapp.com">privacy@sanhealthapp.com</a></p>
+
+      <h2>9. Changes to This Policy</h2>
+      <p>For material changes we will display an in-app notice and update this page.</p>
+    </section>
+
+    <footer class="site">
+      <a href="/">Home</a> · <a href="/terms.html">Terms</a> · <a href="/support.html">Support</a>
+      <br><br>
+      © 2026 SAN Daily.
+    </footer>
+  </div>
+</body>
+</html>
